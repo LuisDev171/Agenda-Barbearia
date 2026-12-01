@@ -4,6 +4,12 @@ Sistema de agendamento online para barbearia. O cliente marca o horário pelo ce
 
 Feito em HTML, CSS e JavaScript puro (sem bibliotecas), instalável como app (PWA).
 
+## Como fica
+
+| Agenda do dono | Cliente: horário | Cliente: comanda |
+|:-:|:-:|:-:|
+| <img src="prints/agenda.jpg" width="220"> | <img src="prints/c3.jpg" width="220"> | <img src="prints/c5.jpg" width="220"> |
+
 ## O que o cliente faz (`index.html`)
 1. Escolhe o serviço
 2. Escolhe o profissional (ou "sem preferência")
